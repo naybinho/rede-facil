@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.redefacil.RedeFacil</id>
+  <name>Rede Fácil</name>
+  <summary>Mapeador gráfico de pastas de rede para Linux sem linha de comando</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <developer id="io.github.naybinho">
+    <name>naybinho</name>
+  </developer>
+
+  <description>
+    <p>
+      O Rede Fácil é um aplicativo gráfico moderno e de código aberto (GTK4 + Libadwaita) criado para facilitar a descoberta de servidores e o mapeamento de pastas compartilhadas na rede no Linux, sem precisar usar terminal ou comandos manuais em nenhuma etapa.
+    </p>
+    <p>Principais recursos:</p>
+    <ul>
+      <li>Scanner automático da rede local (encontra computadores Windows, servidores Samba, storages NAS, Linux via SSH/SFTP, FTP e NFS).</li>
+      <li>Navegador visual de pastas e subpastas compartilhadas via libsmbclient (compatível de SMB1 a SMB3) com seleção múltipla para mapear várias pastas de uma só vez.</li>
+      <li>Suporte direto a caminhos estilo Windows (\\servidor\pasta), links Nextcloud/WebDAV, SFTP, FTP, FTPS e NFS.</li>
+      <li>Criação automática de atalhos locais em ~/Pastas de Rede para uso em qualquer aplicativo instalado.</li>
+      <li>Armazenamento criptografado de senhas no Chaveiro do Sistema (GNOME Keyring) e reconexão automática ao iniciar o computador.</li>
+      <li>Desinstalador gráfico completo integrado ao aplicativo.</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.redefacil.RedeFacil.desktop</launchable>
+
+  <url type="homepage">https://github.com/naybinho/rede-facil</url>
+  <url type="bugtracker">https://github.com/naybinho/rede-facil/issues</url>
+  <url type="vcs-browser">https://github.com/naybinho/rede-facil</url>
+
+  <provides>
+    <binary>rede-facil</binary>
+  </provides>
+
+  <recommends>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </recommends>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+
+  <categories>
+    <category>Network</category>
+    <category>FileTransfer</category>
+    <category>GTK</category>
+  </categories>
+
+  <keywords>
+    <keyword>rede</keyword>
+    <keyword>samba</keyword>
+    <keyword>windows</keyword>
+    <keyword>smb</keyword>
+    <keyword>nas</keyword>
+    <keyword>sftp</keyword>
+    <keyword>webdav</keyword>
+    <keyword>nextcloud</keyword>
+    <keyword>nfs</keyword>
+  </keywords>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="1.4.0" date="2026-12-11">
+      <description>
+        <p>Lançamento oficial Open Source (GNU GPL-3.0-or-later) com metadados AppStream completos para a Central de Programas, ícones multi-resolução e janela Sobre o Rede Fácil.</p>
+      </description>
+    </release>
+    <release version="1.3.0" date="2026-12-11">
+      <description>
+        <p>Correção automática de marcadores duplicados na barra lateral do Gerenciador de Arquivos (Nautilus).</p>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-12-11">
+      <description>
+        <p>Mapeamento de múltiplas pastas simultaneamente e desinstalador gráfico completo integrado.</p>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-12-11">
+      <description>
+        <p>Novo navegador direto de pastas e subpastas compartilhadas via libsmbclient com autenticação gráfica.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-10">
+      <description>
+        <p>Versão inicial em GTK4 e Libadwaita com descoberta automática na rede local e reconexão no login.</p>
+      </description>
+    </release>
+  </releases>
+</component>

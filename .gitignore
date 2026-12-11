@@ -1,0 +1,17 @@
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pacotes compilados localmente (publicados via GitHub Releases)
+*.deb
+
+# Atalhos locais gerados com caminhos da máquina do usuário
+/*.desktop
+
+# Ambientes virtuais e editores
+.venv/
+venv/
+.vscode/
+.idea/
+*~

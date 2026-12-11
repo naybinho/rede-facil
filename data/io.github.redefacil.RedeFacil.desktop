@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Rede Fácil
+GenericName=Mapeador de Pastas de Rede
+Comment=Mapeie pastas compartilhadas da rede (Windows, Samba, NAS, SSH, Nextcloud, FTP, NFS) sem linha de comando
+Exec=/usr/bin/rede-facil
+Icon=io.github.redefacil.RedeFacil
+Terminal=false
+StartupNotify=true
+StartupWMClass=io.github.redefacil.RedeFacil
+Categories=Network;FileTransfer;GTK;
+Keywords=rede;samba;windows;smb;pasta;mapear;compartilhamento;nas;sftp;ssh;webdav;nfs;

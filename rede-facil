@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Ponto de entrada do aplicativo Rede Fácil."""
+
+from __future__ import annotations
+
+import os
+from pathlib import Path
+import sys
+
+
+def _setup_import_path() -> None:
+    here = Path(__file__).resolve().parent
+    installed_lib = Path("/usr/lib/rede-facil")
+    if (here / "rede_facil").is_dir():
+        if str(here) not in sys.path:
+            sys.path.insert(0, str(here))
+    elif (installed_lib / "rede_facil").is_dir():
+        if str(installed_lib) not in sys.path:
+            sys.path.insert(0, str(installed_lib))
+
+
+def main() -> int:
+    _setup_import_path()
+
+    os.environ.setdefault("GDK_BACKEND", "wayland,x11")
+
+    autostart = "--autostart" in sys.argv[1:]
+    uninstall = "--uninstall" in sys.argv[1:]
+    if "--help" in sys.argv[1:] or "-h" in sys.argv[1:]:
+        print("Rede Fácil — Mapeador gráfico de pastas de rede para Linux")
+        print("Basta abrir pelo Menu de Aplicativos (sem argumentos).")
+        return 0
+
+    from rede_facil.ui import RedeFacilApplication
+
+    app = RedeFacilApplication(autostart_mode=autostart, uninstall_mode=uninstall)
+    return app.run([])
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
